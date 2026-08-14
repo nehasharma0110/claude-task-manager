@@ -159,6 +159,13 @@ h1 {
   background: #fee2e2;
 }
 
+.task-counter {
+  text-align: left;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin: 12px 0 0;
+}
+
 .empty-state {
   display: none;
   text-align: center;

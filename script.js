@@ -8,6 +8,7 @@ const input = document.getElementById("task-input");
 const filtersEl = document.getElementById("filters");
 const listEl = document.getElementById("task-list");
 const emptyStateEl = document.getElementById("empty-state");
+const counterEl = document.getElementById("task-counter");
 
 function loadTasks() {
   try {
@@ -91,6 +92,9 @@ function render() {
   });
 
   emptyStateEl.classList.toggle("visible", filtered.length === 0);
+
+  const remaining = tasks.filter((t) => !t.completed).length;
+  counterEl.textContent = `${remaining} task${remaining === 1 ? "" : "s"} remaining`;
 }
 
 form.addEventListener("submit", (e) => {
